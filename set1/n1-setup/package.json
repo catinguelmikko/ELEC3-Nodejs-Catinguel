@@ -1,0 +1,18 @@
+{
+  "name": "n1-setup",
+  "version": "1.0.0",
+  "description": "Practice project for npm package management",
+  "main": "index.js",
+  "author": "Mikko Catinguel",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
